@@ -1,0 +1,200 @@
+{
+  "auditLedger": {
+    "title": "Registered deliveries"
+  },
+  "ledger": {
+    "title": "Registered deliveries and inventory",
+    "subtitle": "Records nobody can change",
+    "columns": {
+      "hash": "Record code",
+      "origin": "Origin",
+      "destination": "Destination",
+      "status": "Status",
+      "zone": "Destination zone",
+      "delivered": "Delivered"
+    },
+    "status": {
+      "INITIATED": "On the way",
+      "REGISTERED": "Being registered",
+      "CERTIFIED": "Verified",
+      "FAILED": "Retrying"
+    },
+    "empty": "No deliveries registered yet.",
+    "noHash": "Not sent"
+  },
+  "page": {
+    "title": "Delivery history",
+    "subtitle": "Every delivery is registered and nobody can change it",
+    "export": "Export report",
+    "exporting": "Generating report...",
+    "ledger": "Registered deliveries",
+    "count": "{{count}} deliveries",
+    "range": "{{from}}–{{to}} of {{total}} deliveries",
+    "prev": "Previous",
+    "next": "Next",
+    "loadError": "Could not load the deliveries.",
+    "retry": "Retry"
+  },
+  "toolbar": {
+    "search": "Search by code or zone",
+    "period": "Period",
+    "periods": {
+      "7d": "Last 7 days",
+      "30d": "Last 30 days",
+      "all": "Whole period"
+    },
+    "statusFilter": "Filter by status",
+    "tabs": {
+      "all": "All",
+      "inTransit": "On the way",
+      "anchoring": "Being registered",
+      "verified": "Verified",
+      "retrying": "Retrying"
+    }
+  },
+  "card": {
+    "title": "Traceability record",
+    "close": "Close record",
+    "loadError": "Could not load the delivery.",
+    "steps": {
+      "opened": "Mission opened",
+      "registered": "Delivery registered",
+      "anchored": "Stored on the blockchain: it can no longer be changed",
+      "onTheWay": "The brigade is on the way",
+      "anchoring": "Being stored on the blockchain (takes a few minutes)",
+      "retrying": "Could not be stored on the blockchain; retried every 5 minutes (attempts: {{count}})",
+      "pending": "Waiting for the delivery",
+      "confirmed": "Confirmed",
+      "delivered": "Delivered in the field",
+      "sealed": "Registered with its digital fingerprint"
+    },
+    "viewTx": "View transaction",
+    "items": "Delivered resources",
+    "itemsHint": "Delivered / planned. Less than planned can be delivered, never more.",
+    "integrity": "Integrity",
+    "publicCode": "Public code",
+    "recordHash": "Record hash",
+    "evidences": "Evidence files",
+    "technical": "Technical detail for auditing",
+    "technicalHint": "The hash is the fingerprint of the delivery record. If anyone changed a field or an evidence, the fingerprint would no longer match the one stored on the blockchain.",
+    "transaction": "Blockchain transaction",
+    "verify": {
+      "title": "Delivery verification",
+      "hint": "Compares the current data and files of the delivery with what is stored on the blockchain.",
+      "action": "Verify integrity",
+      "again": "Check again",
+      "checking": "Verifying...",
+      "ok": "No changes: the record matches what is stored on the blockchain.",
+      "mismatch": "Alert: the record changed after it was stored on the blockchain.",
+      "notFound": "The delivery is not registered yet.",
+      "unavailable": "The blockchain is not answering right now. Try again in a few minutes.",
+      "error": "Could not verify the delivery.",
+      "recomputed": "Recomputed",
+      "onChain": "On blockchain"
+    },
+    "copy": "Copy",
+    "copied": "Copied",
+    "publicHint": "Public verification link: anyone can check the delivery without signing in.",
+    "download": "Download",
+    "downloading": "Generating report...",
+    "downloadError": "Could not generate the report.",
+    "resource": "Resource {{id}}",
+    "gps": "Location (GPS)",
+    "evidence": "Evidence",
+    "evidenceTypes": {
+      "PHOTO": "Photo",
+      "PDF": "PDF",
+      "AUDIO": "Audio"
+    },
+    "open": "Open",
+    "outcome": {
+      "verified": {
+        "title": "Delivery verified",
+        "text": "The record of this delivery matches the one stored on the blockchain: nobody changed it after it was registered."
+      },
+      "tampered": {
+        "title": "The record does not match",
+        "text": "The data or evidence of this delivery changed after it was stored on the blockchain. Check the technical detail and report it."
+      },
+      "checking": {
+        "title": "Checking the delivery…",
+        "text": "The delivery record is being compared with the one stored on the blockchain."
+      },
+      "anchoring": {
+        "title": "Delivery registered",
+        "text": "The delivery is stored. The blockchain still has to confirm it; you can check it in a few minutes."
+      },
+      "retrying": {
+        "title": "Delivery registered, not yet on the blockchain",
+        "text": "Sending it to the blockchain failed and is retried every 5 minutes. The delivery is not lost."
+      },
+      "onTheWay": {
+        "title": "The brigade is on its way",
+        "text": "The delivery can be checked once the brigade registers it in the field."
+      },
+      "unavailable": {
+        "title": "Could not check it now",
+        "text": "The blockchain is not answering right now. Try again in a few minutes."
+      },
+      "error": {
+        "title": "Could not check the delivery",
+        "text": "Try again. If the problem continues, check your connection."
+      }
+    }
+  },
+  "export": {
+    "titleTable": "Download audit report",
+    "titleDelivery": "Download delivery report",
+    "format": "Format",
+    "formats": {
+      "pdf": "PDF",
+      "pdfHint": "Backend report with each delivery's hash, transaction and verification status.",
+      "pdfDeliveryHint": "Report of the delivery's zone on the delivery day: if there were several deliveries that day, all are included.",
+      "xlsx": "Excel (.xlsx)",
+      "xlsxHint": "One row per delivery, ready to filter and sort.",
+      "xlsxDeliveryHint": "Only this delivery: summary, resources and evidence in separate sheets."
+    },
+    "range": "Date range (optional)",
+    "from": "From",
+    "to": "To",
+    "rangeHint": "Both days are included. Leave it empty to export the whole period.",
+    "download": "Download",
+    "generating": "Generating...",
+    "cancel": "Cancel",
+    "sheets": {
+      "table": "Deliveries",
+      "summary": "Delivery",
+      "items": "Resources",
+      "evidence": "Evidence"
+    },
+    "columns": {
+      "code": "Public code",
+      "zone": "Zone",
+      "status": "Status",
+      "delivered": "Delivery date",
+      "transaction": "Transaction hash",
+      "verifyUrl": "Verification link"
+    },
+    "fields": {
+      "field": "Field",
+      "value": "Value",
+      "delivered": "Delivered",
+      "received": "Registered",
+      "anchored": "Anchored",
+      "resource": "Resource (id)",
+      "quantity": "Quantity",
+      "type": "Type",
+      "hash": "File hash",
+      "captured": "Captured",
+      "latitude": "Latitude",
+      "longitude": "Longitude"
+    },
+    "errors": {
+      "rangeInvalid": "The end date cannot be before the start date.",
+      "noDeliveries": "There are no deliveries in that date range.",
+      "deliveryRequired": "The delivery has not loaded yet. Try again.",
+      "notRegistered": "The delivery is not registered yet: the PDF will be available once it is delivered.",
+      "generic": "Could not generate the report."
+    }
+  }
+}

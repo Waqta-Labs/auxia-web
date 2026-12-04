@@ -1,0 +1,57 @@
+{
+  "signIn": {
+    "title": "Welcome back",
+    "subtitle": "Sign in to the AuxIA Command Center",
+    "email": "Institutional email",
+    "emailPlaceholder": "name@institution.gov",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "submit": "Sign in",
+    "loading": "Verifying...",
+    "lockHint": "After 5 failed attempts in a row, the account is locked.",
+    "errors": {
+      "credentialsRequired": "Enter your email and password.",
+      "invalidCredentials": "Incorrect email or password.",
+      "accountLocked": "Account locked after too many failed attempts. Contact your administrator.",
+      "networkError": "Could not reach the server. Please try again."
+    }
+  },
+  "hero": {
+    "eyebrow": "Command Center",
+    "title": "Humanitarian aid, prioritized and traceable.",
+    "subtitle": "Decide where to help first, coordinate distribution and verify every delivery on the blockchain.",
+    "pills": {
+      "priority": "Prioritization",
+      "distribution": "Distribution",
+      "traceability": "Traceability"
+    }
+  },
+  "footer": "© Waqta Labs · AuxIA",
+  "profile": {
+    "title": "My profile",
+    "subtitle": "Your account and preferences",
+    "account": "Account details",
+    "fullName": "Full name",
+    "email": "Email",
+    "role": "Role",
+    "organization": "Organization",
+    "status": "Status",
+    "statuses": {
+      "ACTIVE": "Active",
+      "LOCKED": "Locked",
+      "DISABLED": "Disabled"
+    },
+    "managedNote": "Your organization manages these details; to change them, talk to the administrator.",
+    "brigade": "My brigade",
+    "brigadeName": "Brigade",
+    "missions": "Missions",
+    "missionsValue": "{{assigned}} assigned · {{completed}} completed",
+    "preferences": "Preferences",
+    "language": "Language",
+    "timeZone": "Time zone",
+    "lastLogin": "Last sign-in",
+    "sessionExpires": "Session expires",
+    "signOut": "Sign out"
+  }
+}

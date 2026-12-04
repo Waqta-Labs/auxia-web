@@ -1,0 +1,405 @@
+{
+  "gisMap": {
+    "title": "Mapa GIS multivariable",
+    "subtitle": "{{zones}} zonas con ubicación · {{critical}} críticas",
+    "noEmergency": "No hay una emergencia activa.",
+    "loading": "Cargando zonas…",
+    "loadError": "No se pudieron cargar las zonas.",
+    "empty": "Todavía no hay zonas con coordenadas en esta emergencia.",
+    "emptyHint": "Usa «Nueva zona» y haz clic en el mapa para registrar la primera.",
+    "cluster": "{{count}} zonas agrupadas: acercar",
+    "brigade": "Brigada {{name}}",
+    "sosPin": "SOS {{category}}: {{text}}",
+    "blockedRoad_one": "{{name}}: {{count}} reporte de vía bloqueada",
+    "blockedRoad_other": "{{name}}: {{count}} reportes de vía bloqueada",
+    "map": {
+      "label": "Mapa de calor de zonas por prioridad",
+      "zoomIn": "Acercar",
+      "zoomOut": "Alejar"
+    },
+    "search": {
+      "placeholder": "Buscar zona, distrito, provincia o coordenadas",
+      "label": "Buscar en el mapa",
+      "zone": "Zona",
+      "place": "Lugar",
+      "coordinates": "Ir a {{value}}",
+      "searching": "Buscando…",
+      "noResults": "Sin resultados.",
+      "hint": "Pulsa Enter para buscar también lugares.",
+      "error": "No se pudo buscar el lugar. Intenta de nuevo.",
+      "department": "Departamento",
+      "province": "Provincia",
+      "district": "Distrito",
+      "loadingPlaces": "Cargando lugares…"
+    },
+    "tools": {
+      "label": "Herramientas del mapa",
+      "move": "Mover",
+      "measure": "Medir",
+      "newZone": "Nueva zona",
+      "clear": "Borrar",
+      "recenter": "Recentrar",
+      "peru": "Todo el Perú"
+    },
+    "hints": {
+      "measureEmpty": "Haz clic en el mapa para marcar puntos y medir distancias.",
+      "measure": "Distancia total: {{distance}}",
+      "create": "Haz clic donde está la zona afectada para registrarla.",
+      "created": "Zona registrada: {{name}}.",
+      "updated": "Población actualizada: {{name}}."
+    },
+    "layers": {
+      "title": "Capas",
+      "heat": "Mapa de calor de prioridad",
+      "zones": "Zonas (marcadores)",
+      "roads": "Vías bloqueadas (reportes ciudadanos)",
+      "sos": "SOS ciudadanos",
+      "brigades": "Brigadas (base GPS)",
+      "opacity": "Opacidad del calor",
+      "unavailable": "Las zonas inundadas y la cobertura celular aún no las entrega el servicio.",
+      "boundaries": "Límites administrativos"
+    },
+    "legend": {
+      "title": "Leyenda",
+      "low": "Demanda baja",
+      "critical": "Crítica",
+      "needs": "Necesidad",
+      "all": "Todas"
+    },
+    "popup": {
+      "reasons": "Por qué esta prioridad",
+      "noScore": "Sin puntaje de urgencia",
+      "noScoreHint": "Aún no tiene puntaje: falta registrar la población o reportes de campo.",
+      "noReasons": "No hay detalle disponible del puntaje.",
+      "manual": "Prioridad manual",
+      "needs": "Necesidades",
+      "damage": "Daño",
+      "people": "Personas afectadas",
+      "status": "Estado",
+      "gps": "GPS",
+      "assign": "Asignar brigada",
+      "detail": "Ver detalle",
+      "close": "Cerrar",
+      "editImpact": "Editar población afectada",
+      "level": {
+        "CRITICAL": "Prioridad crítica",
+        "HIGH": "Prioridad alta",
+        "MEDIUM": "Prioridad media",
+        "LOW": "Prioridad baja"
+      },
+      "place": "Ubicación"
+    },
+    "dialog": {
+      "title": "Nueva zona",
+      "intro": "Se registra en la emergencia activa. Con la población afectada, el puntaje de urgencia se calcula al instante.",
+      "name": "Nombre de la zona",
+      "namePlaceholder": "Ej. Sector Santa Rosa",
+      "latitude": "Latitud",
+      "longitude": "Longitud",
+      "damage": "Nivel de daño",
+      "damageNone": "Sin especificar",
+      "cancel": "Cancelar",
+      "create": "Registrar zona",
+      "creating": "Registrando…",
+      "impactTitle": "Población afectada de {{name}}",
+      "impactIntro": "Solo cambian los datos que escribas; el puntaje de urgencia se recalcula.",
+      "save": "Guardar",
+      "saving": "Guardando…",
+      "place": "Ubicación: {{name}}",
+      "outside": "Estas coordenadas están fuera de los límites del Perú."
+    },
+    "impact": {
+      "title": "Población afectada (opcional)",
+      "population": "Población total",
+      "familiesAffected": "Familias afectadas",
+      "peopleAffected": "Personas afectadas",
+      "children": "Niños",
+      "elderlyPeople": "Adultos mayores",
+      "disabledPeople": "Personas con discapacidad"
+    },
+    "errors": {
+      "nameRequired": "Escribe el nombre de la zona.",
+      "nameTooLong": "El nombre puede tener hasta 150 caracteres.",
+      "latitudeInvalid": "La latitud debe estar entre -90 y 90.",
+      "longitudeInvalid": "La longitud debe estar entre -180 y 180.",
+      "countInvalid": "Los datos de población deben ser números enteros iguales o mayores que 0.",
+      "impactEmpty": "Escribe al menos un dato de población.",
+      "noEmergency": "No hay una emergencia activa donde registrar la zona.",
+      "forbidden": "Solo una autoridad puede registrar zonas.",
+      "generic": "No se pudo registrar la zona."
+    },
+    "place": {
+      "outside": "Fuera de los límites del Perú",
+      "clear": "Quitar"
+    }
+  },
+  "prioritization": {
+    "title": "Priorización IA",
+    "subtitle": "Bandeja de zonas ordenadas por Urgency Score",
+    "noEmergency": "No hay una emergencia activa.",
+    "error": "No se pudo cargar el ranking de zonas.",
+    "retry": "Reintentar",
+    "manual": "Manual",
+    "empty": "Ninguna zona coincide con los filtros.",
+    "toolbar": {
+      "search": "Buscar zona o ID",
+      "scoreRange": "Urgency Score",
+      "min": "Mín.",
+      "max": "Máx.",
+      "need": "Tipo de necesidad",
+      "allNeeds": "Todas las necesidades",
+      "clear": "Limpiar filtros",
+      "scoreLabel": "Score",
+      "scoreMin": "Score mínimo",
+      "scoreMax": "Score máximo",
+      "sort": {
+        "label": "Ordenar zonas",
+        "priority": "Orden: por prioridad",
+        "nameAsc": "Orden: nombre A → Z",
+        "nameDesc": "Orden: nombre Z → A"
+      }
+    },
+    "tabs": {
+      "all": "Todas",
+      "critical": "Críticas",
+      "unscored": "Sin puntaje",
+      "served": "Atendidas"
+    },
+    "columns": {
+      "score": "Score",
+      "zone": "Zona",
+      "needs": "Necesidades",
+      "damage": "Daño",
+      "people": "Personas afectadas",
+      "status": "Estado"
+    },
+    "pagination": {
+      "range": "{{from}}–{{to}} de {{total}} zonas",
+      "prev": "Anterior",
+      "next": "Siguiente"
+    }
+  },
+  "map": {
+    "title": "Mapa de calor de auxilio",
+    "layers": {
+      "zones": "Zonas afectadas",
+      "coverage": "Cobertura",
+      "brigades": "Bases de brigadas"
+    },
+    "caption": "Mapa de calor de auxilio · intensidad creciente →",
+    "open": "Abrir mapa completo",
+    "wheelHint": "Usa Ctrl (⌘) + rueda para acercar o alejar"
+  },
+  "priority": {
+    "title": "Priorización IA",
+    "subtitle": "Orden por Urgency Score",
+    "why": "Por qué está priorizada",
+    "assign": "Asignar brigada",
+    "empty": "Aún no hay zonas con puntaje de urgencia."
+  },
+  "needs": {
+    "MEDICAL": "Médico",
+    "RESCUE": "Rescate",
+    "FOOD": "Alimentos",
+    "WATER": "Agua",
+    "SHELTER": "Refugio",
+    "HYGIENE": "Higiene",
+    "MEDICINE": "Medicina",
+    "OTHER": "Otros"
+  },
+  "reasons": {
+    "children_one": "{{count}} niño",
+    "children_other": "{{count}} niños",
+    "elderly_one": "{{count}} adulto mayor",
+    "elderly_other": "{{count}} adultos mayores",
+    "injured_one": "{{count}} herido",
+    "injured_other": "{{count}} heridos",
+    "families_one": "{{count}} familia afectada",
+    "families_other": "{{count}} familias afectadas",
+    "noSignal": "sin señal {{value}} h",
+    "noAid": "{{value}} h sin atención",
+    "accessCut": "acceso cortado",
+    "isolatedZone": "zona aislada",
+    "waterShortage": "sin agua potable"
+  },
+  "damage": {
+    "LOW": "Bajo",
+    "MODERATE": "Moderado",
+    "SEVERE": "Severo",
+    "CRITICAL": "Crítico"
+  },
+  "zoneStatus": {
+    "REGISTERED": "Registrada",
+    "PRIORITIZED": "Priorizada",
+    "SERVED": "Atendida"
+  },
+  "features": {
+    "damageLevel": "Nivel de daño",
+    "peopleAffected": "Personas afectadas",
+    "familiesAffected": "Familias afectadas",
+    "children": "Presencia de menores",
+    "elderlyPeople": "Adultos mayores",
+    "disabledPeople": "Personas con discapacidad",
+    "population": "Población",
+    "hoursWithoutAid": "Tiempo sin atención",
+    "needs": "Necesidades reportadas"
+  },
+  "drawer": {
+    "close": "Cerrar",
+    "next": "Qué hacer ahora",
+    "recommendation": {
+      "attendFirst": "Atiéndela primero: asigna una brigada desde este panel.",
+      "attendFirstBlocked": "Atiéndela primero, pero los ciudadanos reportan la vía bloqueada: asigna una brigada y confirma una ruta alterna antes de que salga.",
+      "attendAfter": "Atiéndela después de las zonas de prioridad crítica y alta. Revísala de nuevo si llegan más reportes.",
+      "monitor": "Por ahora no es urgente: vigila si llegan nuevos reportes de la zona.",
+      "completeData": "Todavía no tiene puntaje: registra el daño, la población y las necesidades de la zona para que la IA la priorice."
+    },
+    "explain": "Explicabilidad IA",
+    "summary": "{{features}} → Score {{score}}",
+    "breakdown": "Desglose del puntaje",
+    "topOnly": "Se muestran las variables que más puntos sumaron.",
+    "model": "Modelo {{version}}.",
+    "unavailable": "Esta zona todavía no tiene puntaje.",
+    "missing": "Falta registrar: {{variables}}.",
+    "explainError": "No se pudo cargar la explicación del puntaje.",
+    "loadError": "No se pudo cargar el detalle de la zona.",
+    "data": "Datos de la zona",
+    "fields": {
+      "status": "Estado",
+      "damage": "Nivel de daño",
+      "location": "Ubicación GPS",
+      "population": "Población",
+      "families": "Familias afectadas",
+      "people": "Personas afectadas",
+      "children": "Menores",
+      "elderly": "Adultos mayores",
+      "disabled": "Personas con discapacidad",
+      "lastAid": "Última ayuda recibida",
+      "needs": "Necesidades",
+      "access": "Acceso reportado"
+    },
+    "noLocation": "Sin ubicación",
+    "noAid": "Aún no recibe ayuda",
+    "manualTitle": "Prioridad manual",
+    "manualSince": "Establecida el {{date}}",
+    "removeManual": "Quitar prioridad manual",
+    "assign": "Asignar brigada",
+    "override": "Anular score",
+    "readOnly": "Tu rol solo permite consultar.",
+    "noNeeds": "Sin necesidades reportadas",
+    "noAccessIssues": "Ningún ciudadano reportó problemas de acceso"
+  },
+  "override": {
+    "title": "Anular score con prioridad manual",
+    "hint": "La zona pasará al primer lugar del ranking. La justificación queda en el historial de decisiones de la zona.",
+    "label": "Justificación",
+    "placeholder": "Ej.: Acceso cortado y heridos sin atención reportados por la brigada.",
+    "confirm": "Confirmar",
+    "cancel": "Cancelar",
+    "saving": "Guardando...",
+    "errors": {
+      "reasonRequired": "Escribe una justificación.",
+      "forbidden": "Solo una autoridad activa puede cambiar la prioridad.",
+      "generic": "No se pudo guardar. Inténtalo nuevamente."
+    }
+  },
+  "plan": {
+    "back": "Volver al detalle",
+    "title": "Plan de distribución",
+    "intro": "Qué recursos recibe esta zona y qué brigada los lleva.",
+    "status": {
+      "PROPOSED": "Propuesto",
+      "APPROVED": "Aprobado",
+      "REJECTED": "Rechazado",
+      "EXECUTED": "Entregado"
+    },
+    "coverage": {
+      "label": "Cobertura",
+      "FULL": "Total",
+      "PARTIAL": "Parcial",
+      "NONE": "Sin cobertura"
+    },
+    "items": {
+      "resource": "Recurso",
+      "recommended": "Recomendado",
+      "quantity": "A entregar",
+      "unknown": "Recurso desconocido"
+    },
+    "justification": "Justificación de la IA",
+    "approve": "Aprobar y asignar brigada",
+    "approving": "Aprobando...",
+    "approveHint": "Al aprobar, la IA elige la brigada libre más cercana con un líder y se abre la entrega en la App de Campo.",
+    "rejectAction": "Rechazar",
+    "cancel": "Cancelar",
+    "reject": {
+      "title": "Rechazar plan",
+      "hint": "Se libera el inventario reservado. El motivo queda en el historial de la zona.",
+      "label": "Motivo",
+      "confirm": "Confirmar rechazo",
+      "saving": "Rechazando...",
+      "reasonRequired": "Escribe el motivo del rechazo."
+    },
+    "noBrigade": {
+      "title": "Aprobado sin brigada",
+      "retry": "Asignar brigada",
+      "assigning": "Asignando...",
+      "reasons": {
+        "none": "Tu organización todavía no tiene brigadas. El administrador puede crearlas en Logística de campo.",
+        "ready_one": "Ya hay {{count}} brigada libre con líder. Pide la asignación.",
+        "ready_other": "Ya hay {{count}} brigadas libres con líder. Pide la asignación.",
+        "busy": "Ninguna brigada está libre y con líder: {{onMission}} en misión, {{offDuty}} fuera de servicio y {{withoutLeader}} libres sin líder. Cuando una termine su misión o tenga líder, vuelve a pedir la asignación."
+      },
+      "blocked": "Mientras el plan no tenga brigada no se abre la misión ni la entrega de esta zona."
+    },
+    "assigned": {
+      "title": "Brigada asignada",
+      "unnamed": "Brigada asignada",
+      "text": "La entrega ya está abierta para la App de Campo."
+    },
+    "executed": "La entrega de este plan ya fue registrada.",
+    "rejectedNote": "El último plan de esta zona fue rechazado.",
+    "none": "Esta zona todavía no tiene un plan de distribución.",
+    "generateHint": "La IA reparte el inventario de tu organización entre todas las zonas con puntaje y necesidades, así que se crean planes para varias zonas a la vez. Cada plan queda propuesto hasta que lo apruebes o rechaces.",
+    "noScore": "Esta zona aún no tiene puntaje: la IA no puede incluirla en el reparto.",
+    "noneAfter": "La IA no creó un plan nuevo para esta zona. Es lo esperado si ya está cubierta o no tiene necesidades pendientes; también puede faltar puntaje, necesidades reportadas o inventario. Los planes de otras zonas sí pudieron crearse.",
+    "generate": "Generar recomendación con IA",
+    "generating": "Generando...",
+    "loadError": "No se pudo cargar el plan de la zona.",
+    "errors": {
+      "forbidden": "Solo una autoridad activa puede decidir sobre los planes.",
+      "generic": "No se pudo completar la operación. Inténtalo nuevamente."
+    }
+  },
+  "sos": {
+    "title": "SOS recientes",
+    "subtitle": "Alertas enviadas por ciudadanos, incluso sin conexión",
+    "empty": "Aún no hay SOS de ciudadanos.",
+    "error": "No se pudieron cargar los SOS.",
+    "noZone": "Sin zona",
+    "noPosition": "Sin ubicación",
+    "unknownCategory": "SOS",
+    "assign": {
+      "label": "Zona del SOS",
+      "choose": "Asignar a una zona…",
+      "action": "Asignar zona",
+      "saving": "Asignando...",
+      "alreadyAssigned": "Este SOS ya tiene zona.",
+      "error": "No se pudo asignar la zona. Inténtalo nuevamente."
+    },
+    "category": { "MEDICAL": "Médico", "RESCUE": "Rescate", "SUPPLIES": "Víveres" },
+    "children_one": "{{count}} niño",
+    "children_other": "{{count}} niños",
+    "elderly_one": "{{count}} adulto mayor",
+    "elderly_other": "{{count}} adultos mayores",
+    "injured_one": "{{count}} herido",
+    "injured_other": "{{count}} heridos"
+  },
+  "access": {
+    "ROAD_BLOCKED": "Vía bloqueada",
+    "NO_DRINKING_WATER": "Sin agua potable",
+    "NO_CELL_SIGNAL": "Sin señal",
+    "DAMAGED_BUILDING": "Edificio dañado",
+    "reports_one": "{{count}} reporte",
+    "reports_other": "{{count}} reportes"
+  }
+}

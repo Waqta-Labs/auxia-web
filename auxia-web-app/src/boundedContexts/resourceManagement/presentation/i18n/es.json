@@ -1,0 +1,250 @@
+{
+  "inventory": {
+    "title": "Inventario y Almacenes",
+    "subtitle": "Disponibilidad de suministros por centro de acopio",
+    "warehouse": "Almacén",
+    "loadError": "No se pudo cargar el inventario.",
+    "retry": "Reintentar",
+    "banner": "Desabastecimiento próximo: {{name}} bajo el mínimo (disponible {{available}}, mínimo {{minimum}})",
+    "viewAlerts": "Ver alertas",
+    "readOnly": "Solo lectura: tu rol puede consultar el stock, pero no cambiarlo. Para reponer un recurso, pídeselo al administrador de tu organización.",
+    "actions": {
+      "in": "Registrar entrada",
+      "out": "Registrar salida",
+      "newResource": "Nuevo recurso"
+    },
+    "levels": {
+      "OK": "OK",
+      "LOW": "Bajo",
+      "CRITICAL": "Crítico"
+    },
+    "categories": {
+      "MEDICAL": "Médico",
+      "RESCUE": "Rescate",
+      "SUPPLIES": "Suministros",
+      "ALL": "Todos",
+      "WATER": "Agua",
+      "FOOD": "Alimentos",
+      "SHELTER": "Refugio",
+      "HYGIENE": "Higiene",
+      "MEDICINE": "Medicinas",
+      "OTHER": "Otros"
+    },
+    "tabs": {
+      "ALL": "Todos",
+      "MEDICAL": "Médico",
+      "RESCUE": "Rescate",
+      "SUPPLIES": "Suministros"
+    },
+    "cards": {
+      "label": "Recursos",
+      "of": "de {{total}} en almacén",
+      "available": "Disponible",
+      "minimum": "mínimo {{value}}",
+      "reserved": "{{value}} reservado",
+      "more": "Ver todos",
+      "moreLabel": "Ver los {{count}} recursos restantes"
+    },
+    "table": {
+      "title": "Existencias",
+      "filter": "Filtrar por categoría",
+      "empty": "No hay recursos en esta categoría.",
+      "resource": "Recurso",
+      "category": "Categoría",
+      "onHand": "En almacén",
+      "reserved": "Reservado",
+      "available": "Disponible",
+      "minimum": "Mínimo",
+      "status": "Estado",
+      "actions": "Acciones",
+      "in": "Entrada",
+      "out": "Salida",
+      "inFor": "Registrar entrada de {{name}}",
+      "outFor": "Registrar salida de {{name}}"
+    },
+    "alerts": {
+      "title": "Alertas de desabastecimiento",
+      "filter": "Filtrar alertas",
+      "loadError": "No se pudieron cargar las alertas.",
+      "status": {
+        "OPEN": "Abiertas",
+        "RESOLVED": "Resueltas"
+      },
+      "empty": {
+        "OPEN": "No hay alertas abiertas. Todo el stock está sobre su mínimo.",
+        "RESOLVED": "Todavía no hay alertas resueltas."
+      },
+      "detail": "Disponible {{available}} · mínimo {{minimum}}",
+      "raised": "Alerta desde {{date}}",
+      "resolved": "Resuelta el {{date}}",
+      "restock": "Reabastecer",
+      "viewAll": "Ver las {{count}} alertas",
+      "viewDetail": "Ver detalle de alertas"
+    },
+    "in": {
+      "title": "Registrar entrada",
+      "hint": "Suma lo recibido al stock en almacén.",
+      "submit": "Registrar entrada"
+    },
+    "out": {
+      "title": "Registrar salida",
+      "hint": "Resta del stock disponible. Queda registrada como ajuste con su motivo.",
+      "submit": "Registrar salida"
+    },
+    "new": {
+      "title": "Nuevo recurso",
+      "hint": "Se registra sin stock; después registra su primera entrada.",
+      "name": "Nombre",
+      "category": "Categoría",
+      "categoryPlaceholder": "Elige una categoría",
+      "unit": "Unidad",
+      "unitPlaceholder": "Elige una unidad",
+      "minimum": "Stock mínimo",
+      "submit": "Registrar recurso"
+    },
+    "form": {
+      "resource": "Recurso",
+      "quantity": "Cantidad",
+      "reason": "Motivo",
+      "reasonPlaceholder": "Ej.: entrega a albergue, merma",
+      "current": "En almacén: {{onHand}} · disponible: {{available}}",
+      "saving": "Guardando...",
+      "cancel": "Cancelar"
+    },
+    "setup": {
+      "title": "Todavía no hay inventario",
+      "create": "Crear inventario",
+      "admin": "Crea el inventario de tu organización para empezar a registrar recursos.",
+      "other": "El administrador de la organización aún no creó el inventario."
+    },
+    "noResources": {
+      "title": "Aún no hay recursos",
+      "admin": "Registra el primero con \"Nuevo recurso\" y luego su primera entrada.",
+      "other": "El administrador todavía no registró recursos."
+    },
+    "errors": {
+      "nameRequired": "Escribe el nombre del recurso.",
+      "categoryRequired": "Elige una categoría.",
+      "unitRequired": "Elige la unidad.",
+      "minimumInvalid": "El stock mínimo debe ser un número entero igual o mayor que 0.",
+      "resourceRequired": "Elige un recurso.",
+      "quantityInvalid": "La cantidad debe ser un número entero mayor que 0.",
+      "reasonRequired": "Escribe el motivo de la salida.",
+      "exceedsAvailable": "No hay tanto stock disponible: lo reservado para planes no se puede sacar.",
+      "forbidden": "Solo el administrador de la organización puede modificar el inventario.",
+      "generic": "No se pudo completar la operación.",
+      "nameTooLong": "El nombre puede tener hasta 150 caracteres.",
+      "reasonTooLong": "El motivo puede tener hasta 300 caracteres."
+    },
+    "units": {
+      "UNIT": "Unidades",
+      "KG": "Kilogramos (kg)",
+      "LITER": "Litros (L)",
+      "KIT": "Kits"
+    },
+    "breadcrumb": {
+      "label": "Ruta de navegación"
+    },
+    "alertsPage": {
+      "title": "Alertas de desabastecimiento",
+      "subtitle": "Recursos que bajaron de su stock mínimo, de lo más urgente a lo menos urgente.",
+      "summary": "Resumen de alertas",
+      "open": "Abiertas",
+      "critical": "Críticas",
+      "resolved": "Resueltas",
+      "missing": "Faltan",
+      "raisedOn": "Alerta desde {{date}}"
+    },
+    "resourcesPage": {
+      "title": "Recursos del inventario",
+      "subtitle": "{{count}} recursos registrados, los más urgentes primero",
+      "search": "Buscar recurso"
+    }
+  },
+  "fieldLogistics": {
+    "title": "Logística de campo"
+  },
+  "brigades": {
+    "title": "Logística de Campo y Brigadas",
+    "subtitle": "{{deployed}} de {{total}} brigadas desplegadas",
+    "loadError": "No se pudo cargar la información de brigadas.",
+    "retry": "Reintentar",
+    "noSelection": "Todavía no hay brigadas. Crea la primera para empezar.",
+    "status": {
+      "AVAILABLE": "Disponible",
+      "ASSIGNED": "En misión",
+      "OFF_DUTY": "Fuera de servicio"
+    },
+    "roles": {
+      "LEADER": "Líder",
+      "DRIVER": "Conductor",
+      "MEDIC": "Paramédico",
+      "VOLUNTEER": "Voluntario"
+    },
+    "tabs": {
+      "all": "Todas",
+      "assigned": "En misión",
+      "available": "Disponibles",
+      "offDuty": "Fuera de servicio"
+    },
+    "list": {
+      "title": "Brigadas activas",
+      "search": "Buscar brigada o código",
+      "filters": "Filtrar por estado",
+      "empty": "No hay brigadas con ese filtro.",
+      "members": "{{count}} pers."
+    },
+    "mission": {
+      "title": "Misión en curso",
+      "zone": "Zona de destino",
+      "eta": "Llegada estimada",
+      "minutes": "{{count}} min",
+      "distance": "Distancia",
+      "resources": "Recursos a entregar",
+      "openZone": "Ver zona en Priorización IA",
+      "none": "Esta brigada no tiene una misión en curso.",
+      "noneHint": "Las misiones nacen al aprobar un plan de distribución: la IA elige la brigada libre más cercana con un líder.",
+      "goPrioritization": "Ir a Priorización IA"
+    },
+    "detail": {
+      "code": "Código",
+      "base": "Base (GPS)",
+      "members": "Miembros",
+      "noMembers": "Esta brigada todavía no tiene miembros.",
+      "noLeader": "Sin líder: la IA no le asignará misiones hasta que tenga uno.",
+      "remove": "Quitar a {{name}}",
+      "addMember": "Agregar miembro",
+      "memberName": "Nombre",
+      "memberRole": "Rol",
+      "add": "Agregar",
+      "adding": "Agregando...",
+      "putOffDuty": "Poner fuera de servicio",
+      "putInService": "Poner en servicio",
+      "lockedWhileAssigned": "No se puede cambiar la disponibilidad mientras la brigada está en misión.",
+      "readOnly": "Tu rol solo permite consultar. Las brigadas las administra el administrador de la organización.",
+      "memberPhone": "Teléfono"
+    },
+    "new": {
+      "open": "Nueva brigada",
+      "title": "Nueva brigada",
+      "hint": "Nace disponible. Agrega al menos un líder para que pueda recibir misiones.",
+      "name": "Nombre",
+      "code": "Código (opcional)",
+      "codePlaceholder": "Se genera si lo dejas vacío",
+      "latitude": "Latitud de la base",
+      "longitude": "Longitud de la base",
+      "create": "Crear brigada",
+      "saving": "Creando...",
+      "cancel": "Cancelar"
+    },
+    "errors": {
+      "nameRequired": "Escribe el nombre de la brigada.",
+      "locationInvalid": "Escribe una latitud (−90 a 90) y una longitud (−180 a 180) válidas.",
+      "memberNameRequired": "Escribe el nombre del miembro.",
+      "roleInvalid": "Elige un rol válido.",
+      "statusInvalid": "Estado no válido.",
+      "forbidden": "Solo el administrador de la organización puede modificar brigadas.",
+      "generic": "No se pudo completar la operación. Inténtalo nuevamente."
+    }
+  }
+}

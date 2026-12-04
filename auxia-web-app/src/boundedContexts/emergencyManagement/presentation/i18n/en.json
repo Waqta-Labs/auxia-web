@@ -1,0 +1,405 @@
+{
+  "gisMap": {
+    "title": "Multivariable GIS map",
+    "subtitle": "{{zones}} zones with a location · {{critical}} critical",
+    "noEmergency": "There is no active emergency.",
+    "loading": "Loading zones…",
+    "loadError": "The zones could not be loaded.",
+    "empty": "There are no zones with coordinates in this emergency yet.",
+    "emptyHint": "Use \"New zone\" and click on the map to register the first one.",
+    "cluster": "{{count}} zones grouped: zoom in",
+    "brigade": "Brigade {{name}}",
+    "sosPin": "{{category}} SOS: {{text}}",
+    "blockedRoad_one": "{{name}}: {{count}} blocked road report",
+    "blockedRoad_other": "{{name}}: {{count}} blocked road reports",
+    "map": {
+      "label": "Zone priority heat map",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out"
+    },
+    "search": {
+      "placeholder": "Search zone, district, province or coordinates",
+      "label": "Search the map",
+      "zone": "Zone",
+      "place": "Place",
+      "coordinates": "Go to {{value}}",
+      "searching": "Searching…",
+      "noResults": "No results.",
+      "hint": "Press Enter to search places too.",
+      "error": "The place could not be searched. Try again.",
+      "department": "Department",
+      "province": "Province",
+      "district": "District",
+      "loadingPlaces": "Loading places…"
+    },
+    "tools": {
+      "label": "Map tools",
+      "move": "Move",
+      "measure": "Measure",
+      "newZone": "New zone",
+      "clear": "Clear",
+      "recenter": "Recenter",
+      "peru": "All of Peru"
+    },
+    "hints": {
+      "measureEmpty": "Click on the map to mark points and measure distances.",
+      "measure": "Total distance: {{distance}}",
+      "create": "Click where the affected zone is to register it.",
+      "created": "Zone registered: {{name}}.",
+      "updated": "Population updated: {{name}}."
+    },
+    "layers": {
+      "title": "Layers",
+      "heat": "Priority heat map",
+      "zones": "Zones (markers)",
+      "roads": "Blocked roads (citizen reports)",
+      "sos": "Citizen SOS",
+      "brigades": "Brigades (GPS base)",
+      "opacity": "Heat opacity",
+      "unavailable": "Flooded zones and cell coverage are not provided by the service yet.",
+      "boundaries": "Administrative boundaries"
+    },
+    "legend": {
+      "title": "Legend",
+      "low": "Low demand",
+      "critical": "Critical",
+      "needs": "Need",
+      "all": "All"
+    },
+    "popup": {
+      "reasons": "Why this priority",
+      "noScore": "No urgency score",
+      "noScoreHint": "It has no score yet: the population or field reports are missing.",
+      "noReasons": "No score detail is available.",
+      "manual": "Manual priority",
+      "needs": "Needs",
+      "damage": "Damage",
+      "people": "People affected",
+      "status": "Status",
+      "gps": "GPS",
+      "assign": "Assign brigade",
+      "detail": "View detail",
+      "close": "Close",
+      "editImpact": "Edit affected population",
+      "level": {
+        "CRITICAL": "Critical priority",
+        "HIGH": "High priority",
+        "MEDIUM": "Medium priority",
+        "LOW": "Low priority"
+      },
+      "place": "Location"
+    },
+    "dialog": {
+      "title": "New zone",
+      "intro": "It is registered in the active emergency. With the affected population, the urgency score is calculated right away.",
+      "name": "Zone name",
+      "namePlaceholder": "E.g. Santa Rosa sector",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "damage": "Damage level",
+      "damageNone": "Not specified",
+      "cancel": "Cancel",
+      "create": "Register zone",
+      "creating": "Registering…",
+      "impactTitle": "Affected population of {{name}}",
+      "impactIntro": "Only the data you enter changes; the urgency score is recalculated.",
+      "save": "Save",
+      "saving": "Saving…",
+      "place": "Location: {{name}}",
+      "outside": "These coordinates are outside Peru's borders."
+    },
+    "impact": {
+      "title": "Affected population (optional)",
+      "population": "Total population",
+      "familiesAffected": "Families affected",
+      "peopleAffected": "People affected",
+      "children": "Children",
+      "elderlyPeople": "Elderly people",
+      "disabledPeople": "People with disabilities"
+    },
+    "errors": {
+      "nameRequired": "Enter the zone name.",
+      "nameTooLong": "The name can have up to 150 characters.",
+      "latitudeInvalid": "Latitude must be between -90 and 90.",
+      "longitudeInvalid": "Longitude must be between -180 and 180.",
+      "countInvalid": "The population data must be whole numbers equal to or greater than 0.",
+      "impactEmpty": "Enter at least one population figure.",
+      "noEmergency": "There is no active emergency to register the zone in.",
+      "forbidden": "Only an authority can register zones.",
+      "generic": "The zone could not be registered."
+    },
+    "place": {
+      "outside": "Outside Peru's borders",
+      "clear": "Clear"
+    }
+  },
+  "prioritization": {
+    "title": "AI Prioritization",
+    "subtitle": "Zones sorted by Urgency Score",
+    "noEmergency": "There is no active emergency.",
+    "error": "The zone ranking could not be loaded.",
+    "retry": "Retry",
+    "manual": "Manual",
+    "empty": "No zone matches the filters.",
+    "toolbar": {
+      "search": "Search zone or ID",
+      "scoreRange": "Urgency Score",
+      "min": "Min.",
+      "max": "Max.",
+      "need": "Need type",
+      "allNeeds": "All needs",
+      "clear": "Clear filters",
+      "scoreLabel": "Score",
+      "scoreMin": "Minimum score",
+      "scoreMax": "Maximum score",
+      "sort": {
+        "label": "Sort zones",
+        "priority": "Sort: by priority",
+        "nameAsc": "Sort: name A → Z",
+        "nameDesc": "Sort: name Z → A"
+      }
+    },
+    "tabs": {
+      "all": "All",
+      "critical": "Critical",
+      "unscored": "Unscored",
+      "served": "Served"
+    },
+    "columns": {
+      "score": "Score",
+      "zone": "Zone",
+      "needs": "Needs",
+      "damage": "Damage",
+      "people": "People affected",
+      "status": "Status"
+    },
+    "pagination": {
+      "range": "{{from}}–{{to}} of {{total}} zones",
+      "prev": "Previous",
+      "next": "Next"
+    }
+  },
+  "map": {
+    "title": "Aid heat map",
+    "layers": {
+      "zones": "Affected zones",
+      "coverage": "Coverage",
+      "brigades": "Brigade bases"
+    },
+    "caption": "Aid heat map · increasing intensity →",
+    "open": "Open full map",
+    "wheelHint": "Use Ctrl (⌘) + scroll to zoom"
+  },
+  "priority": {
+    "title": "AI Prioritization",
+    "subtitle": "Sorted by Urgency Score",
+    "why": "Why it is prioritized",
+    "assign": "Assign brigade",
+    "empty": "No zones with an urgency score yet."
+  },
+  "needs": {
+    "MEDICAL": "Medical",
+    "RESCUE": "Rescue",
+    "FOOD": "Food",
+    "WATER": "Water",
+    "SHELTER": "Shelter",
+    "HYGIENE": "Hygiene",
+    "MEDICINE": "Medicine",
+    "OTHER": "Other"
+  },
+  "reasons": {
+    "children_one": "{{count}} child",
+    "children_other": "{{count}} children",
+    "elderly_one": "{{count}} elderly person",
+    "elderly_other": "{{count}} elderly people",
+    "injured_one": "{{count}} injured person",
+    "injured_other": "{{count}} injured people",
+    "families_one": "{{count}} family affected",
+    "families_other": "{{count}} families affected",
+    "noSignal": "no signal for {{value}} h",
+    "noAid": "{{value}} h without aid",
+    "accessCut": "access cut off",
+    "isolatedZone": "isolated zone",
+    "waterShortage": "no drinking water"
+  },
+  "damage": {
+    "LOW": "Low",
+    "MODERATE": "Moderate",
+    "SEVERE": "Severe",
+    "CRITICAL": "Critical"
+  },
+  "zoneStatus": {
+    "REGISTERED": "Registered",
+    "PRIORITIZED": "Prioritized",
+    "SERVED": "Served"
+  },
+  "features": {
+    "damageLevel": "Damage level",
+    "peopleAffected": "People affected",
+    "familiesAffected": "Families affected",
+    "children": "Minors present",
+    "elderlyPeople": "Elderly people",
+    "disabledPeople": "People with disabilities",
+    "population": "Population",
+    "hoursWithoutAid": "Time without aid",
+    "needs": "Reported needs"
+  },
+  "drawer": {
+    "close": "Close",
+    "next": "What to do now",
+    "recommendation": {
+      "attendFirst": "Attend it first: assign a brigade from this panel.",
+      "attendFirstBlocked": "Attend it first, but citizens report the road is blocked: assign a brigade and confirm another route before it leaves.",
+      "attendAfter": "Attend it after the critical and high priority zones. Check it again if more reports arrive.",
+      "monitor": "Not urgent for now: watch for new reports from the zone.",
+      "completeData": "It has no score yet: register the damage, population and needs of the zone so the AI can prioritize it."
+    },
+    "explain": "AI explainability",
+    "summary": "{{features}} → Score {{score}}",
+    "breakdown": "Score breakdown",
+    "topOnly": "Showing the variables that added the most points.",
+    "model": "Model {{version}}.",
+    "unavailable": "This zone does not have a score yet.",
+    "missing": "Missing: {{variables}}.",
+    "explainError": "The score explanation could not be loaded.",
+    "loadError": "The zone detail could not be loaded.",
+    "data": "Zone data",
+    "fields": {
+      "status": "Status",
+      "damage": "Damage level",
+      "location": "GPS location",
+      "population": "Population",
+      "families": "Families affected",
+      "people": "People affected",
+      "children": "Minors",
+      "elderly": "Elderly people",
+      "disabled": "People with disabilities",
+      "lastAid": "Last aid received",
+      "needs": "Needs",
+      "access": "Reported access"
+    },
+    "noLocation": "No location",
+    "noAid": "No aid received yet",
+    "manualTitle": "Manual priority",
+    "manualSince": "Set on {{date}}",
+    "removeManual": "Remove manual priority",
+    "assign": "Assign brigade",
+    "override": "Override score",
+    "readOnly": "Your role can only view this.",
+    "noNeeds": "No needs reported",
+    "noAccessIssues": "No citizen reported access problems"
+  },
+  "override": {
+    "title": "Override score with manual priority",
+    "hint": "The zone will move to the top of the ranking. The justification is kept in the zone decision history.",
+    "label": "Justification",
+    "placeholder": "E.g.: Access cut off and injured people without aid reported by the brigade.",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "saving": "Saving...",
+    "errors": {
+      "reasonRequired": "Write a justification.",
+      "forbidden": "Only an active authority can change the priority.",
+      "generic": "Could not save. Please try again."
+    }
+  },
+  "plan": {
+    "back": "Back to details",
+    "title": "Distribution plan",
+    "intro": "Which resources this zone receives and which brigade carries them.",
+    "status": {
+      "PROPOSED": "Proposed",
+      "APPROVED": "Approved",
+      "REJECTED": "Rejected",
+      "EXECUTED": "Delivered"
+    },
+    "coverage": {
+      "label": "Coverage",
+      "FULL": "Full",
+      "PARTIAL": "Partial",
+      "NONE": "None"
+    },
+    "items": {
+      "resource": "Resource",
+      "recommended": "Recommended",
+      "quantity": "To deliver",
+      "unknown": "Unknown resource"
+    },
+    "justification": "AI justification",
+    "approve": "Approve and assign brigade",
+    "approving": "Approving...",
+    "approveHint": "On approval, the AI picks the nearest free brigade with a leader and the delivery opens in the Field App.",
+    "rejectAction": "Reject",
+    "cancel": "Cancel",
+    "reject": {
+      "title": "Reject plan",
+      "hint": "The reserved inventory is released. The reason stays in the zone history.",
+      "label": "Reason",
+      "confirm": "Confirm rejection",
+      "saving": "Rejecting...",
+      "reasonRequired": "Write the reason for the rejection."
+    },
+    "noBrigade": {
+      "title": "Approved without a brigade",
+      "retry": "Assign brigade",
+      "assigning": "Assigning...",
+      "reasons": {
+        "none": "Your organization has no brigades yet. The administrator can create them in Field logistics.",
+        "ready_one": "{{count}} brigade with a leader is free now. Ask for the assignment.",
+        "ready_other": "{{count}} brigades with a leader are free now. Ask for the assignment.",
+        "busy": "No brigade is free and has a leader: {{onMission}} on a mission, {{offDuty}} off duty and {{withoutLeader}} free without a leader. When one finishes its mission or gets a leader, ask for the assignment again."
+      },
+      "blocked": "Until the plan has a brigade, the mission and the delivery of this zone do not start."
+    },
+    "assigned": {
+      "title": "Brigade assigned",
+      "unnamed": "Brigade assigned",
+      "text": "The delivery is now open for the Field App."
+    },
+    "executed": "The delivery of this plan has already been registered.",
+    "rejectedNote": "The last plan of this zone was rejected.",
+    "none": "This zone has no distribution plan yet.",
+    "generateHint": "The AI splits your organization's inventory among every zone with a score and needs, so plans are created for several zones at once. Each plan stays proposed until you approve or reject it.",
+    "noScore": "This zone has no score yet: the AI cannot include it in the split.",
+    "noneAfter": "The AI created no new plan for this zone. That is expected if it is already covered or has no pending needs; a score, reported needs or inventory may also be missing. Plans for other zones may have been created.",
+    "generate": "Generate AI recommendation",
+    "generating": "Generating...",
+    "loadError": "Could not load the zone plan.",
+    "errors": {
+      "forbidden": "Only an active authority can decide on plans.",
+      "generic": "The operation could not be completed. Please try again."
+    }
+  },
+  "sos": {
+    "title": "Recent SOS",
+    "subtitle": "Alerts sent by citizens, even offline",
+    "empty": "No citizen SOS yet.",
+    "error": "The SOS list could not be loaded.",
+    "noZone": "No zone",
+    "noPosition": "No location",
+    "unknownCategory": "SOS",
+    "assign": {
+      "label": "SOS zone",
+      "choose": "Assign to a zone…",
+      "action": "Assign zone",
+      "saving": "Assigning...",
+      "alreadyAssigned": "This SOS already has a zone.",
+      "error": "The zone could not be assigned. Try again."
+    },
+    "category": { "MEDICAL": "Medical", "RESCUE": "Rescue", "SUPPLIES": "Supplies" },
+    "children_one": "{{count}} child",
+    "children_other": "{{count}} children",
+    "elderly_one": "{{count}} elderly person",
+    "elderly_other": "{{count}} elderly people",
+    "injured_one": "{{count}} injured",
+    "injured_other": "{{count}} injured"
+  },
+  "access": {
+    "ROAD_BLOCKED": "Blocked road",
+    "NO_DRINKING_WATER": "No drinking water",
+    "NO_CELL_SIGNAL": "No signal",
+    "DAMAGED_BUILDING": "Damaged building",
+    "reports_one": "{{count}} report",
+    "reports_other": "{{count}} reports"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "signIn": {
+    "title": "Bienvenido de vuelta",
+    "subtitle": "Ingresa al Centro de Mando AuxIA",
+    "email": "Correo institucional",
+    "emailPlaceholder": "nombre@institucion.gob.pe",
+    "password": "Contraseña",
+    "showPassword": "Mostrar contraseña",
+    "hidePassword": "Ocultar contraseña",
+    "submit": "Ingresar",
+    "loading": "Verificando...",
+    "lockHint": "Tras 5 intentos fallidos seguidos, la cuenta se bloquea.",
+    "errors": {
+      "credentialsRequired": "Ingresa tu correo y contraseña.",
+      "invalidCredentials": "Correo o contraseña incorrectos.",
+      "accountLocked": "Cuenta bloqueada por intentos fallidos. Contacta a tu administrador.",
+      "networkError": "No se pudo conectar con el servidor. Inténtalo nuevamente."
+    }
+  },
+  "hero": {
+    "eyebrow": "Centro de Mando",
+    "title": "Ayuda humanitaria, priorizada y trazable.",
+    "subtitle": "Decide dónde ayudar primero, coordina la distribución y verifica cada entrega en blockchain.",
+    "pills": {
+      "priority": "Priorización",
+      "distribution": "Distribución",
+      "traceability": "Trazabilidad"
+    }
+  },
+  "footer": "© Waqta Labs · AuxIA",
+  "profile": {
+    "title": "Mi perfil",
+    "subtitle": "Tu cuenta y tus preferencias",
+    "account": "Datos de la cuenta",
+    "fullName": "Nombre completo",
+    "email": "Correo electrónico",
+    "role": "Rol",
+    "organization": "Organización",
+    "status": "Estado",
+    "statuses": {
+      "ACTIVE": "Activo",
+      "LOCKED": "Bloqueado",
+      "DISABLED": "Deshabilitado"
+    },
+    "managedNote": "Estos datos los administra tu organización; para cambiarlos, habla con el administrador.",
+    "brigade": "Mi brigada",
+    "brigadeName": "Brigada",
+    "missions": "Misiones",
+    "missionsValue": "{{assigned}} asignadas · {{completed}} completadas",
+    "preferences": "Preferencias",
+    "language": "Idioma",
+    "timeZone": "Zona horaria",
+    "lastLogin": "Último acceso",
+    "sessionExpires": "La sesión vence",
+    "signOut": "Cerrar sesión"
+  }
+}

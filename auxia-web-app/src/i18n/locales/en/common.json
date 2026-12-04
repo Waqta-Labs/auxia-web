@@ -1,0 +1,61 @@
+{
+  "appName": "AuxIA",
+  "placeholder": "Screen pending implementation.",
+  "nav": {
+    "dashboard": "Dashboard",
+    "gisMap": "GIS Map",
+    "prioritization": "AI Prioritization",
+    "inventory": "Inventory",
+    "logistics": "Brigades",
+    "audit": "Registered deliveries",
+    "publicPortal": "Public portal"
+  },
+  "actions": {
+    "signOut": "Sign out",
+    "signIn": "Sign in"
+  },
+  "dashboard": {
+    "title": "Command Center",
+    "kpi": {
+      "activeRequests": "Active requests",
+      "offlineShare": "{{percent}}% reported offline",
+      "criticalCases": "Critical cases",
+      "criticalHint": "Critical priority according to the AI",
+      "deployedBrigades": "Deployed brigades",
+      "availableBrigades_one": "{{count}} available",
+      "availableBrigades_other": "{{count}} available",
+      "verifiedSupplies": "Verified supplies",
+      "verifiedHint": "Validated on Blockchain",
+      "pendingZone_one": "{{count}} report without a zone",
+      "pendingZone_other": "{{count}} reports without a zone"
+    },
+    "error": "Some data could not be loaded. Check your connection or sign in again.",
+    "awaitingBrigade_one": "{{count}} approved plan is waiting for a brigade: the aid for that zone is on hold.",
+    "awaitingBrigade_other": "{{count}} approved plans are waiting for a brigade: the aid for those zones is on hold.",
+    "awaitingBrigadeAction": "Review"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Back to home"
+  },
+  "language": "Language",
+  "sidebar": {
+    "activeCrisis": "Active crisis",
+    "live": "Live",
+    "noCrisis": "No active crisis",
+    "navLabel": "Main navigation",
+    "profile": "My profile"
+  },
+  "topbar": {
+    "searchPlaceholder": "Search GPS, report ID, brigade",
+    "realtime": "Live data",
+    "generalAlarm": "General Alarm",
+    "mockData": "Mock data"
+  },
+  "roles": {
+    "ORGANIZATION_ADMIN": "Organization administrator",
+    "AUTHORITY": "Authority",
+    "FIELD_BRIGADE": "Field brigade",
+    "AUDITOR": "Auditor"
+  }
+}
