@@ -18,6 +18,7 @@
 
 .iv-error { margin: 8px 0 0; color: #ff9b9b; font-size: 0.875rem; }
 .iv-note { margin: 0; font-size: 0.8125rem; color: var(--night-100); }
+.iv-readonly { margin: 0; padding: 12px 16px; border: 1px solid var(--cc-line); border-radius: 12px; background: var(--cc-card); color: var(--night-100); font-size: 0.875rem; }
 .iv-alert-banner { margin: 0; padding: 12px 16px; border: 1px solid rgba(255, 77, 77, 0.35); border-radius: 12px; background: rgba(255, 77, 77, 0.1); color: #ffb3b3; font-size: 0.875rem; }
 .iv-banner { display: flex; align-items: center; gap: 12px; margin: 0; padding: 14px 18px; border: 1px solid rgba(255, 77, 77, 0.55); border-radius: 12px; background: rgba(255, 77, 77, 0.12); font-size: 0.9375rem; }
 .iv-banner > span:nth-child(2) { flex: 1; min-width: 0; }

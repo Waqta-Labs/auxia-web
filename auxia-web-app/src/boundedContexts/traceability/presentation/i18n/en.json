@@ -1,12 +1,12 @@
 {
   "auditLedger": {
-    "title": "Blockchain Traceability"
+    "title": "Registered deliveries"
   },
   "ledger": {
-    "title": "Blockchain Traceability and Inventory",
-    "subtitle": "Immutable records",
+    "title": "Registered deliveries and inventory",
+    "subtitle": "Records nobody can change",
     "columns": {
-      "hash": "Transaction hash",
+      "hash": "Record code",
       "origin": "Origin",
       "destination": "Destination",
       "status": "Status",
@@ -15,19 +15,19 @@
     },
     "status": {
       "INITIATED": "On the way",
-      "REGISTERED": "Anchoring",
-      "CERTIFIED": "Validated",
+      "REGISTERED": "Being registered",
+      "CERTIFIED": "Verified",
       "FAILED": "Retrying"
     },
     "empty": "No deliveries registered yet.",
     "noHash": "Not sent"
   },
   "page": {
-    "title": "Blockchain Traceability and History",
-    "subtitle": "Immutable audit of the humanitarian supply chain",
+    "title": "Delivery history",
+    "subtitle": "Every delivery is registered and nobody can change it",
     "export": "Export report",
     "exporting": "Generating report...",
-    "ledger": "Delivery ledger",
+    "ledger": "Registered deliveries",
     "count": "{{count}} deliveries",
     "range": "{{from}}–{{to}} of {{total}} deliveries",
     "prev": "Previous",
@@ -36,7 +36,7 @@
     "retry": "Retry"
   },
   "toolbar": {
-    "search": "Search by hash, public code or zone",
+    "search": "Search by code or zone",
     "period": "Period",
     "periods": {
       "7d": "Last 7 days",
@@ -47,8 +47,8 @@
     "tabs": {
       "all": "All",
       "inTransit": "On the way",
-      "anchoring": "Anchoring",
-      "verified": "Validated",
+      "anchoring": "Being registered",
+      "verified": "Verified",
       "retrying": "Retrying"
     }
   },
@@ -59,14 +59,14 @@
     "steps": {
       "opened": "Mission opened",
       "registered": "Delivery registered",
-      "anchored": "Anchored on the blockchain",
+      "anchored": "Stored on the blockchain: it can no longer be changed",
       "onTheWay": "The brigade is on the way",
-      "anchoring": "Waiting for the transaction to confirm",
-      "retrying": "Anchoring failed; retried every 5 minutes (attempts: {{count}})",
+      "anchoring": "Being stored on the blockchain (takes a few minutes)",
+      "retrying": "Could not be stored on the blockchain; retried every 5 minutes (attempts: {{count}})",
       "pending": "Waiting for the delivery",
       "confirmed": "Confirmed",
       "delivered": "Delivered in the field",
-      "sealed": "Registered and sealed with a hash"
+      "sealed": "Registered with its digital fingerprint"
     },
     "viewTx": "View transaction",
     "items": "Delivered resources",
@@ -80,12 +80,12 @@
     "transaction": "Blockchain transaction",
     "verify": {
       "title": "Delivery verification",
-      "hint": "Recomputes the hash from the current data and files and compares it with the one on the blockchain.",
+      "hint": "Compares the current data and files of the delivery with what is stored on the blockchain.",
       "action": "Verify integrity",
       "again": "Check again",
       "checking": "Verifying...",
-      "ok": "Intact: the record matches the blockchain.",
-      "mismatch": "Mismatch: the record changed after it was anchored.",
+      "ok": "No changes: the record matches what is stored on the blockchain.",
+      "mismatch": "Alert: the record changed after it was stored on the blockchain.",
       "notFound": "The delivery is not registered yet.",
       "unavailable": "The blockchain is not answering right now. Try again in a few minutes.",
       "error": "Could not verify the delivery.",
