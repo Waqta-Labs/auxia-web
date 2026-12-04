@@ -7,10 +7,12 @@ import { usePermissions } from '@bc/identityAccess/presentation/hooks/usePermiss
 import { useActiveEmergency } from '@bc/emergencyManagement/presentation/hooks/useActiveEmergency.js';
 import { useZoneRanking } from '@bc/emergencyManagement/presentation/hooks/useZoneRanking.js';
 import { useFieldReportSummary } from '@bc/emergencyManagement/presentation/hooks/useFieldReportSummary.js';
+import { useRecentSosAlerts } from '@bc/emergencyManagement/presentation/hooks/useRecentSosAlerts.js';
 import { usePlansAwaitingBrigade } from '@bc/emergencyManagement/presentation/hooks/usePlansAwaitingBrigade.js';
 import { useBrigadeOverview } from '@bc/resourceManagement/presentation/hooks/useBrigadeOverview.js';
 import { useDeliveryOverview } from '@bc/traceability/presentation/hooks/useDeliveryOverview.js';
 import UrgencyHeatMap from '@bc/emergencyManagement/presentation/components/urgencyHeatMap.jsx';
+import SosAlertsCard from '@bc/emergencyManagement/presentation/components/sosAlertsCard.jsx';
 import PriorityList from '@bc/emergencyManagement/presentation/components/priorityList.jsx';
 import DeliveriesTable from '@bc/traceability/presentation/components/deliveriesTable.jsx';
 import './dashboard.css';
@@ -31,6 +33,7 @@ export default function DashboardPage() {
   const brigades = useBrigadeOverview();
   const deliveries = useDeliveryOverview({ zones: ranking.data, limit: RECENT_DELIVERIES });
   const awaiting = usePlansAwaitingBrigade(emergencyId);
+  const sosAlerts = useRecentSosAlerts(emergencyId);
 
   // Sin emergencia activa las consultas que dependen de ella nunca arrancan: no es "cargando".
   const noEmergency = emergency.isSuccess && !emergency.data;
@@ -92,6 +95,8 @@ export default function DashboardPage() {
         />
         <PriorityList zones={zones.slice(0, TOP_PRIORITIES)} loading={loading(ranking)} onAssign={isAuthority ? handleAssign : undefined} />
       </div>
+
+      <SosAlertsCard alerts={sosAlerts.data} zones={zones} loading={loading(sosAlerts)} error={sosAlerts.isError} canAssign={isAuthority} />
 
       <DeliveriesTable deliveries={deliveries.data?.recent} loading={loading(deliveries)} />
     </div>

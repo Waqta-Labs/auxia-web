@@ -3,6 +3,7 @@ import { Zone } from '../../domain/entities/Zone.js';
 import { ZoneDetail } from '../../domain/entities/ZoneDetail.js';
 import { ScoreExplanation } from '../../domain/entities/ScoreExplanation.js';
 import { FieldReportSummary } from '../../domain/entities/FieldReportSummary.js';
+import { SosAlert } from '../../domain/entities/SosAlert.js';
 import { parseUtc } from '@shared/utils/formatters.js';
 
 // Único lugar donde cambia la forma del backend: DTO -> entidad.
@@ -83,5 +84,38 @@ export function toFieldReportSummary(reports) {
   return new FieldReportSummary({
     total: reports.length,
     pendingZone: reports.filter((r) => r.pendingZoneAssignment).length,
+  });
+}
+// Reportes de campo que vienen de un SOS ciudadano, del más reciente al más antiguo, hasta `limit`.
+export function recentCitizenReports(reports, limit) {
+  return reports
+    .filter((report) => report.source === 'CITIZEN')
+    .map((report) => ({ report, time: parseUtc(report.reportedAt) ?? 0 }))
+    .sort((a, b) => b.time - a.time)
+    .slice(0, limit)
+    .map(({ report }) => report);
+}
+
+// GET /emergencies/{id}/field-reports (CITIZEN) + GET /field-reports/{id}/sos -> SosAlert.
+// `sosByReportId` trae lo que marcó el ciudadano; sin él (404) la alerta se muestra con lo que sí se sabe.
+export function toSosAlerts(reports, sosByReportId = {}) {
+  return reports.map((report) => {
+    const sos = sosByReportId[report.id] ?? null;
+    return new SosAlert({
+      id: report.id,
+      reportId: sos?.clientReportId ?? null,
+      category: sos?.category ?? null,
+      text: report.text ?? '',
+      reportedAt: parseUtc(report.reportedAt),
+      latitude: sos?.location?.latitude ?? null,
+      longitude: sos?.location?.longitude ?? null,
+      zoneId: report.zoneId ?? null,
+      people: {
+        children: sos?.people?.children ?? 0,
+        elderly: sos?.people?.elderly ?? 0,
+        injured: sos?.people?.injured ?? 0,
+      },
+      accessConditions: sos?.accessConditions ?? [],
+    });
   });
 }

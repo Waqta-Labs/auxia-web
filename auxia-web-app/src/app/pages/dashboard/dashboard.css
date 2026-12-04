@@ -102,6 +102,26 @@
 .dm-open:hover { background: rgba(33, 33, 97, 0.95); }
 .dm-open:focus-visible { outline: 2px solid var(--color-sky); outline-offset: 2px; }
 
+/* SOS ciudadanos recientes */
+.sos { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.sos__skeleton { height: 64px; margin-bottom: 10px; }
+.sos__item { display: grid; gap: 6px; padding: 14px 16px; border-radius: 12px; background: var(--cc-card-inner); border-left: 3px solid var(--color-sky); }
+.sos__item.is-pending { border-left-color: #ffb020; }
+.sos__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.sos__category { padding: 3px 10px; border-radius: 999px; background: rgba(255, 77, 77, 0.16); color: var(--color-coral); font-size: 0.75rem; font-weight: 700; }
+.sos__category--SUPPLIES { background: rgba(133, 213, 246, 0.16); color: var(--color-sky); }
+.sos__category--RESCUE { background: rgba(255, 176, 32, 0.18); color: #ffb020; }
+.sos__category--UNKNOWN { background: rgba(255, 255, 255, 0.1); color: var(--night-100); }
+.sos__time { font-size: 0.8125rem; color: var(--night-100); }
+.sos__text { margin: 0; font-size: 0.9375rem; overflow-wrap: anywhere; }
+.sos__meta { margin: 0; font-size: 0.8125rem; color: var(--night-100); }
+.sos__assign { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 4px; }
+.sos__assign select { height: 34px; min-width: 200px; padding: 0 10px; border: 1px solid var(--cc-line); border-radius: 8px; background: rgba(0, 0, 0, 0.28); color: #fff; font: inherit; font-size: 0.8125rem; }
+.sos__assign-btn { height: 34px; padding: 0 14px; border: 0; border-radius: 8px; background: var(--color-lime); color: var(--night-600); font: inherit; font-size: 0.8125rem; font-weight: 700; cursor: pointer; }
+.sos__assign-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.sos__assign-error { font-size: 0.8125rem; color: #ffb3b3; }
+.sos__tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+
 /* dashboard-map-preview-2 */
 .map-panel .gm { touch-action: pan-y; }
 .map-panel .gm__corner { bottom: 36px; }

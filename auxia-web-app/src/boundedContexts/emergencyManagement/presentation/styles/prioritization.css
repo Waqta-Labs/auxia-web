@@ -164,6 +164,8 @@
 .pz-items th:first-child, .pz-items td:first-child { text-align: left; }
 .pz-items td { padding: 7px 0; border-top: 1px solid var(--cc-line); text-align: right; font-variant-numeric: tabular-nums; }
 .pz-box--ok { border: 1px solid rgba(190, 242, 100, 0.4); background: rgba(190, 242, 100, 0.08); }
+.pz-box--next { border: 1px solid rgba(133, 213, 246, 0.45); background: rgba(133, 213, 246, 0.08); }
+.pz-box--next .pz-label { color: #85d5f6; }
 .pz-box--ok .pz-label { color: var(--color-lime); }
 .pz-brigade { font-size: 1.125rem; font-weight: 700; margin: 2px 0; }
 

@@ -9,6 +9,7 @@
     "emptyHint": "Use \"New zone\" and click on the map to register the first one.",
     "cluster": "{{count}} zones grouped: zoom in",
     "brigade": "Brigade {{name}}",
+    "sosPin": "{{category}} SOS: {{text}}",
     "blockedRoad_one": "{{name}}: {{count}} blocked road report",
     "blockedRoad_other": "{{name}}: {{count}} blocked road reports",
     "map": {
@@ -52,6 +53,7 @@
       "heat": "Priority heat map",
       "zones": "Zones (markers)",
       "roads": "Blocked roads (citizen reports)",
+      "sos": "Citizen SOS",
       "brigades": "Brigades (GPS base)",
       "opacity": "Heat opacity",
       "unavailable": "Flooded zones and cell coverage are not provided by the service yet.",
@@ -244,6 +246,14 @@
   },
   "drawer": {
     "close": "Close",
+    "next": "What to do now",
+    "recommendation": {
+      "attendFirst": "Attend it first: assign a brigade from this panel.",
+      "attendFirstBlocked": "Attend it first, but citizens report the road is blocked: assign a brigade and confirm another route before it leaves.",
+      "attendAfter": "Attend it after the critical and high priority zones. Check it again if more reports arrive.",
+      "monitor": "Not urgent for now: watch for new reports from the zone.",
+      "completeData": "It has no score yet: register the damage, population and needs of the zone so the AI can prioritize it."
+    },
     "explain": "AI explainability",
     "summary": "{{features}} → Score {{score}}",
     "breakdown": "Score breakdown",
@@ -359,6 +369,30 @@
       "forbidden": "Only an active authority can decide on plans.",
       "generic": "The operation could not be completed. Please try again."
     }
+  },
+  "sos": {
+    "title": "Recent SOS",
+    "subtitle": "Alerts sent by citizens, even offline",
+    "empty": "No citizen SOS yet.",
+    "error": "The SOS list could not be loaded.",
+    "noZone": "No zone",
+    "noPosition": "No location",
+    "unknownCategory": "SOS",
+    "assign": {
+      "label": "SOS zone",
+      "choose": "Assign to a zone…",
+      "action": "Assign zone",
+      "saving": "Assigning...",
+      "alreadyAssigned": "This SOS already has a zone.",
+      "error": "The zone could not be assigned. Try again."
+    },
+    "category": { "MEDICAL": "Medical", "RESCUE": "Rescue", "SUPPLIES": "Supplies" },
+    "children_one": "{{count}} child",
+    "children_other": "{{count}} children",
+    "elderly_one": "{{count}} elderly person",
+    "elderly_other": "{{count}} elderly people",
+    "injured_one": "{{count}} injured",
+    "injured_other": "{{count}} injured"
   },
   "access": {
     "ROAD_BLOCKED": "Blocked road",
