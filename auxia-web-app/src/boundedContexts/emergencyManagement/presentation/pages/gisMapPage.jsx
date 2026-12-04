@@ -11,6 +11,7 @@ import { env } from '@shared/infrastructure/config/env.js';
 import { boundsView, distanceMeters } from '@shared/presentation/components/geoMap/mercator.js';
 import { useActiveEmergency } from '../hooks/useActiveEmergency.js';
 import { useZoneRanking } from '../hooks/useZoneRanking.js';
+import { useRecentSosAlerts } from '../hooks/useRecentSosAlerts.js';
 import { formatDistance, heatPointOf } from '../utils/gisColors.js';
 import MapMarkers from '../components/mapMarkers.jsx';
 import MeasureLayer from '../components/measureLayer.jsx';
@@ -37,9 +38,10 @@ export default function GisMapPage() {
   const emergencyId = emergency.data?.id;
   const ranking = useZoneRanking(emergencyId, { explainTop: 0 });
   const brigadeQuery = useBrigadeOverview();
+  const sosQuery = useRecentSosAlerts(emergencyId);
 
   const [view, setView] = useState(DEFAULT_VIEW);
-  const [layers, setLayers] = useState({ heat: true, zones: true, roads: true, brigades: true, boundaries: true });
+  const [layers, setLayers] = useState({ heat: true, zones: true, roads: true, sos: true, brigades: true, boundaries: true });
   const boundaries = useBoundaries();
   const [place, setPlace] = useState(null); // { feature, lat, lng } | { outside: true, lat, lng }
   const stageRef = useRef(null);
@@ -182,6 +184,9 @@ export default function GisMapPage() {
                 brigades={brigades}
                 showZones={layers.zones}
                 showBrigades={layers.brigades}
+                sosAlerts={sosQuery.data}
+                showSos={layers.sos}
+                sosLabel={(alert) => t('gisMap.sosPin', { category: alert.category ? t('sos.category.' + alert.category) : t('sos.unknownCategory'), text: alert.text })}
                 showBlockedRoads={layers.roads}
                 blockedRoadLabel={(zone) => t('gisMap.blockedRoad', { name: zone.name, count: zone.blockedRoadReports })}
                 selectedId={selected?.id ?? null}

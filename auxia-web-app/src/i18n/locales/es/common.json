@@ -7,7 +7,7 @@
     "prioritization": "Priorización IA",
     "inventory": "Inventario",
     "logistics": "Brigadas",
-    "audit": "Trazabilidad Blockchain",
+    "audit": "Entregas registradas",
     "publicPortal": "Portal público"
   },
   "actions": {
@@ -48,7 +48,7 @@
   },
   "topbar": {
     "searchPlaceholder": "Buscar GPS, ID de reporte, brigada",
-    "realtime": "Modo Tiempo Real Activo",
+    "realtime": "Datos actualizados en vivo",
     "generalAlarm": "Alarma General",
     "mockData": "Datos de prueba"
   },

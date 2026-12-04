@@ -59,6 +59,9 @@ export default function InventoryPage() {
         </div>
       </header>
 
+      {/* Sin permiso de edición no hay botones: se dice por qué y a quién pedir la reposición. */}
+      {!isAdmin && inventory && <p className="iv-readonly" role="note">{t('inventory.readOnly')}</p>}
+
       {inventoryQuery.isError && (
         <p className="iv-alert-banner" role="alert">
           {inventoryQuery.error?.detail ?? t('inventory.loadError')} <button type="button" className="iv-link-btn" onClick={() => inventoryQuery.refetch()}>{t('inventory.retry')}</button>

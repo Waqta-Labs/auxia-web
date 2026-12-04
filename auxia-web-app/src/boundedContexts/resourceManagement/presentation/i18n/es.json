@@ -7,6 +7,7 @@
     "retry": "Reintentar",
     "banner": "Desabastecimiento próximo: {{name}} bajo el mínimo (disponible {{available}}, mínimo {{minimum}})",
     "viewAlerts": "Ver alertas",
+    "readOnly": "Solo lectura: tu rol puede consultar el stock, pero no cambiarlo. Para reponer un recurso, pídeselo al administrador de tu organización.",
     "actions": {
       "in": "Registrar entrada",
       "out": "Registrar salida",

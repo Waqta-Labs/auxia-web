@@ -90,3 +90,25 @@ export const fieldReportDtos = Array.from({ length: 1248 }, (_, i) => ({
   id: 'fr-' + i,
   pendingZoneAssignment: i % 34 === 0, // 37 reportes sin zona
 }));
+// SOS ciudadanos (GET /emergencies/{id}/field-reports con source CITIZEN y GET /field-reports/{id}/sos).
+export const sosReportDtos = [
+  { id: 'sos-1', source: 'CITIZEN', text: 'SOS Médico. Necesitan ayuda 2 heridos.', reportedAt: '2026-12-03T22:05:00', zoneId: null },
+  { id: 'sos-2', source: 'CITIZEN', text: 'SOS Rescate. Vía bloqueada.', reportedAt: '2026-12-03T21:40:00', zoneId: 'zone-1' },
+  { id: 'fr-1', source: 'AUTHORITY', text: 'Reporte de la autoridad', reportedAt: '2026-12-03T21:30:00', zoneId: 'zone-1' },
+];
+export const sosDetailDtos = {
+  'sos-1': {
+    clientReportId: 'b822449e-63fb-4676-a6fe-0e457cbda940',
+    category: 'MEDICAL',
+    location: { latitude: -12.1017, longitude: -77.0176 },
+    people: { children: 0, elderly: 0, injured: 2 },
+    accessConditions: [],
+  },
+  'sos-2': {
+    clientReportId: '5f1c2a0e-3b7d-4c0a-9f65-1d6a4e2b8c11',
+    category: 'RESCUE',
+    location: { latitude: -11.9436, longitude: -76.7078 },
+    people: { children: 1, elderly: 1, injured: 0 },
+    accessConditions: ['ROAD_BLOCKED'],
+  },
+};

@@ -7,7 +7,7 @@
     "prioritization": "AI Prioritization",
     "inventory": "Inventory",
     "logistics": "Brigades",
-    "audit": "Blockchain Traceability",
+    "audit": "Registered deliveries",
     "publicPortal": "Public portal"
   },
   "actions": {
@@ -48,7 +48,7 @@
   },
   "topbar": {
     "searchPlaceholder": "Search GPS, report ID, brigade",
-    "realtime": "Real-Time Mode Active",
+    "realtime": "Live data",
     "generalAlarm": "General Alarm",
     "mockData": "Mock data"
   },

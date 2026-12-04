@@ -6,7 +6,7 @@ const NO_CLUSTER_ZOOM = 16;
 
 // Marcadores de zona (agrupados cuando se tocan), de brigadas y de vías bloqueadas, sobre el mapa.
 export default function MapMarkers({
-  ctx, zones, brigades, showZones, showBrigades, showBlockedRoads = false, selectedId, onSelect, onCluster,
+  ctx, zones, brigades, sosAlerts = [], showSos = false, sosLabel = () => '', showZones, showBrigades, showBlockedRoads = false, selectedId, onSelect, onCluster,
   clusterLabel, brigadeLabel, blockedRoadLabel = () => '',
 }) {
   const { view, toScreen } = ctx;
@@ -33,6 +33,17 @@ export default function MapMarkers({
           </span>
         );
       })}
+
+      {showSos &&
+        sosAlerts.filter((alert) => alert.hasPosition).map((alert) => {
+          const s = toScreen(alert.latitude, alert.longitude);
+          const label = sosLabel(alert);
+          return (
+            <span key={'sos-' + alert.id} className="gm-sos" style={{ transform: 'translate(' + s.x + 'px,' + s.y + 'px)' }} title={label} role="img" aria-label={label}>
+              !
+            </span>
+          );
+        })}
 
       {showBrigades &&
         brigades.map((brigade) => {

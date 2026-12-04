@@ -7,6 +7,7 @@
     "retry": "Retry",
     "banner": "Stock-out ahead: {{name}} is below its minimum (available {{available}}, minimum {{minimum}})",
     "viewAlerts": "View alerts",
+    "readOnly": "Read-only: your role can check the stock but not change it. To restock a resource, ask your organization administrator.",
     "actions": {
       "in": "Register entry",
       "out": "Register exit",

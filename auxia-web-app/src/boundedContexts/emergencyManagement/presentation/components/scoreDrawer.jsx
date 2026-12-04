@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { formatDateTime, formatNumber, humanize } from '@shared/utils/formatters.js';
 import { levelOf } from '../../domain/enums/priorityLevel.js';
+import { AccessCondition } from '../../domain/enums/accessCondition.js';
+import { recommendFor } from '../../domain/services/zoneRecommendation.js';
 import { useZonePriorityDetail } from '../hooks/useZonePriorityDetail.js';
 import { useRemoveManualPriority } from '../hooks/useRemoveManualPriority.js';
 import { featureLabel, formatContribution } from '../utils/featureLabel.js';
@@ -64,6 +66,11 @@ export default function ScoreDrawer({ zoneId, row, canManage, initialView = 'det
   ];
 
   const summaryScore = explanation?.score ?? score;
+  // El siguiente paso para la autoridad: los factores del score dicen el porqué, esto dice qué hacer.
+  const recommendation = recommendFor({
+    priorityLevel: zone?.priorityLevel ?? row?.priorityLevel ?? null,
+    blockedRoadReports: access.find(({ condition }) => condition === AccessCondition.ROAD_BLOCKED)?.reports ?? 0,
+  });
 
   return (
     <>
@@ -101,6 +108,11 @@ export default function ScoreDrawer({ zoneId, row, canManage, initialView = 'det
 
           {zone && (
             <>
+              <section className="pz-box pz-box--next" aria-labelledby="pz-next-title">
+                <span id="pz-next-title" className="pz-label">{t('drawer.next')}</span>
+                <p>{t('drawer.recommendation.' + recommendation)}</p>
+              </section>
+
               {manual && (
                 <section className="pz-box pz-box--manual">
                   <span className="pz-label">{t('drawer.manualTitle')}</span>
